@@ -1,0 +1,106 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #1e293b;
+    padding: 2rem 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #38bdf8;
+    margin-bottom: 0.25rem;
+}
+
+h2 {
+    color: #94a3b8;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 1.5rem;
+}
+
+label {
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+    color: #cbd5e1;
+}
+
+input {
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+button {
+    padding: 0.7rem;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0ea5e9;
+}
+
+.error {
+    background-color: #7f1d1d;
+    color: #fecaca;
+    padding: 0.6rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.success {
+    background-color: #14532d;
+    color: #bbf7d0;
+    padding: 0.8rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.hint {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-top: 1rem;
+}
+
+img {
+    margin: 1rem 0;
+    border-radius: 8px;
+}
+
+.logout-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.logout-link:hover {
+    text-decoration: underline;
+}

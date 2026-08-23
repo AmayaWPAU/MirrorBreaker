@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - MirrorBreaker Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>MirrorBreaker Lab</h1>
+        <h2>Dashboard</h2>
+
+        <div class="success">
+            ✓ You are securely logged in as <b>{{ username }}</b>
+        </div>
+
+        <p>This is a protected page. Reaching this page required:</p>
+        <ul>
+            <li>✓ Correct username and password</li>
+            <li>✓ Correct 6-digit MFA code</li>
+        </ul>
+
+        <a href="{{ url_for('logout') }}" class="logout-link">Log Out</a>
+    </div>
+</body>
+</html>

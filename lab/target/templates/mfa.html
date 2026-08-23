@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MFA Verification - MirrorBreaker Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>MirrorBreaker Lab</h1>
+        <h2>Two-Factor Authentication</h2>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="error">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <p>Scan this QR code with Google Authenticator (or any TOTP app):</p>
+        <img src="data:image/png;base64,{{ qr_code }}" alt="QR Code">
+
+        <p class="hint">Or enter this secret manually: <b>{{ secret }}</b></p>
+
+        <form method="POST" action="{{ url_for('mfa') }}">
+            <label for="code">Enter 6-digit code</label>
+            <input type="text" id="code" name="code" maxlength="6" required autofocus>
+
+            <button type="submit">Verify</button>
+        </form>
+
+        <p class="hint">Dev tip: check your VS Code terminal — the valid code is printed there.</p>
+    </div>
+</body>
+</html>
